@@ -1,12 +1,12 @@
 Summary:	Interactive ASCII name and synonym chart
 Summary(pl.UTF-8):	Interaktywna tablica kodów i synonimów ASCII
 Name:		ascii
-Version:	3.32
+Version:	3.33
 Release:	1
 License:	BSD
 Group:		Applications/Text
 Source0:	http://www.catb.org/~esr/ascii/%{name}-%{version}.tar.gz
-# Source0-md5:	5cef94c0335833d726a80c9748f004bb
+# Source0-md5:	814950b81d6511005a4d7073510e7a71
 URL:		http://www.catb.org/~esr/ascii/
 BuildRequires:	ruby-asciidoctor
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
